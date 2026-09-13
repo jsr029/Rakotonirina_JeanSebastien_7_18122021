@@ -140,3 +140,11 @@ les-petits-plats/
 │   └── main.js             ← orchestration + event listeners
 └── package.json            (optionnel – si tu utilises un watcher sass)
 ```
+
+
+## ✨ Améliorations automatiques
+
+- Dernière amélioration automatique le 2026-09-13 17:35
+- Structure et documentation optimisées
+- Bonnes pratiques appliquées
+- Fichiers de contribution et de conduite ajoutés
