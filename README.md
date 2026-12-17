@@ -17,6 +17,7 @@ la recette, la liste des ingrédients de la recette, la description de la recett
 ## 1. Cas d’utilisation
 
 ```javascript
+
 <div align="center">
   <img src="./cas/Cas_d_utilisation1.jpg" width="220" alt="cas d'utilisation 1/4">
   <img src="./cas/Cas_d_utilisation2.jpg" width="220" alt="cas d'utilisation 2/4">
@@ -24,6 +25,7 @@ la recette, la liste des ingrédients de la recette, la description de la recett
   <img src="./cas/Cas_d_utilisation4.jpg" width="220 alt="cas d'utilisation 4/4">
 </div>
 
+```
 
 L'application consiste en une page simple, réalisée avec Javascript (sans Framework) utilisant des fonctions natives (foreach, map, filter,...) dans la branch Algo2 et des boucles (for), des conditions (if, else if) dans la branch Master, au niveau de l'input principal, comme demandé et vu avec mon Mentor.
 

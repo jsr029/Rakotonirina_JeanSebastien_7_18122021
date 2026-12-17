@@ -1,0 +1,82 @@
+// ============================================================
+// HEADER
+// ============================================================
+
+.entete {
+  @include flex(column, flex-start, center);
+  gap: $space-sm;
+  margin-bottom: $space-lg;
+  text-align: center;
+
+  @include respond-to(md) {
+    margin-bottom: $space-xl;
+  }
+
+  &_logo {
+    img {
+      height: 42px;
+      width: auto;
+      margin: 0 auto;
+
+      @include respond-to(md) {
+        height: 50px;
+      }
+    }
+  }
+
+  h1 {
+    font-size: $font-size-xl;
+    color: $color-primary;
+    margin: $space-xs 0 $space-sm;
+
+    @include respond-to(md) {
+      font-size: $font-size-3xl;
+      margin: $space-sm 0 $space-md;
+    }
+  }
+
+  &_searchInput {
+    position: relative;
+    width: 100%;
+    max-width: 900px;
+
+    input.globalSearch {
+      width: 100%;
+      padding: 16px 48px 16px 18px;
+      background: $color-bg-input;
+      border-radius: $radius;
+      font-family: $font-secondary;
+      font-size: $font-size-base;
+      transition: box-shadow $transition;
+
+      @include respond-to(md) {
+        padding: 22px 55px 22px 25px;
+        font-size: $font-size-md;
+      }
+
+      &::placeholder {
+        color: $color-placeholder;
+      }
+
+      &:focus {
+        outline: none;
+        box-shadow: 0 0 0 3px rgba($color-ingredient, 0.35);
+      }
+    }
+
+    i.fa-search {
+      position: absolute;
+      right: 16px;
+      top: 50%;
+      transform: translateY(-50%);
+      font-size: 1.4rem;
+      color: $color-dark;
+      pointer-events: none;
+
+      @include respond-to(md) {
+        right: 20px;
+        font-size: 1.8rem;
+      }
+    }
+  }
+}

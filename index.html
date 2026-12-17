@@ -2,66 +2,100 @@
 <html lang="fr">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Les Petits Plats – Trouvez rapidement vos recettes préférées" />
   <title>Les Petits Plats</title>
-  <link rel="stylesheet" href="css/style.css"/>
-  <link rel="icon" href="favicon.ico"/>
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="icon" href="favicon.ico" />
   <script src="https://kit.fontawesome.com/a773d24a5d.js" crossorigin="anonymous"></script>
 </head>
 <body>
 
-<div class="global">
+  <div class="global">
 
-  <header class="entete">
-    <div class="entete_logo">
-      <img src="assets/img/Logo.png" alt="Les Petits Plats">
+    <header class="entete">
+      <div class="entete_logo">
+        <img src="assets/img/Logo.png" alt="Les Petits Plats" width="50" height="50" />
+      </div>
+      <h1>Les petits plats</h1>
+
+      <div class="entete_searchInput">
+        <input
+          type="search"
+          class="globalSearch"
+          placeholder="Rechercher une recette, un ingrédient..."
+          aria-label="Recherche principale"
+          autocomplete="off"
+        />
+        <i class="fa fa-search" aria-hidden="true"></i>
+      </div>
+    </header>
+
+    <div class="tags-container" aria-live="polite"></div>
+
+    <div class="dropdown" role="group" aria-label="Filtres de recherche">
+
+      <div class="dropdown-block ingredients">
+        <input
+          type="text"
+          class="search-in-dropdown"
+          placeholder="Rechercher un ingrédient"
+          data-type="ingredients"
+          aria-label="Filtrer les ingrédients"
+        />
+        <h2>
+          <span>Ingrédients</span>
+          <i class="fa fa-chevron-down" aria-hidden="true"></i>
+        </h2>
+        <ul class="list ingredients-list" role="listbox"></ul>
+      </div>
+
+      <div class="dropdown-block appliances">
+        <input
+          type="text"
+          class="search-in-dropdown"
+          placeholder="Rechercher un appareil"
+          data-type="appliances"
+          aria-label="Filtrer les appareils"
+        />
+        <h2>
+          <span>Appareils</span>
+          <i class="fa fa-chevron-down" aria-hidden="true"></i>
+        </h2>
+        <ul class="list appliances-list" role="listbox"></ul>
+      </div>
+
+      <div class="dropdown-block ustensils">
+        <input
+          type="text"
+          class="search-in-dropdown"
+          placeholder="Rechercher un ustensile"
+          data-type="ustensils"
+          aria-label="Filtrer les ustensiles"
+        />
+        <h2>
+          <span>Ustensiles</span>
+          <i class="fa fa-chevron-down" aria-hidden="true"></i>
+        </h2>
+        <ul class="list ustensils-list" role="listbox"></ul>
+      </div>
+
     </div>
-    <h1>Les petits plats</h1>
 
-    <div class="entete_searchInput">
-      <input type="search" class="globalSearch" placeholder="Rechercher une recette" aria-label="Recherche principale" />
-      <i class="fa fa-search"></i>
-    </div>
-  </header>
-
-  <div class="tags-container"></div>
-
-  <div class="dropdown">
-
-    <div class="dropdown-block ingredients">
-      <input type="text" class="search-in-dropdown" placeholder="Rechercher un ingrédient" data-type="ingredients"/>
-      <h2><span>Ingrédients</span><i class="fa fa-chevron-down"></i></h2>
-      <div class="list ingredients-list"></div>
+    <div class="stats">
+      <span class="recipes-count">50 recettes</span>
     </div>
 
-    <div class="dropdown-block appliances">
-      <input type="text" class="search-in-dropdown" placeholder="Rechercher un appareil" data-type="appliances"/>
-      <h2><span>Appareils</span><i class="fa fa-chevron-down"></i></h2>
-      <div class="list appliances-list"></div>
-    </div>
-
-    <div class="dropdown-block ustensils">
-      <input type="text" class="search-in-dropdown" placeholder="Rechercher un ustensile" data-type="ustensils"/>
-      <h2><span>Ustensiles</span><i class="fa fa-chevron-down"></i></h2>
-      <div class="list ustensils-list"></div>
-    </div>
+    <main class="recipes-grid" aria-live="polite"></main>
 
   </div>
 
-  <div class="stats">
-    <span class="recipes-count">50 recettes</span>
-  </div>
-
-  <main class="recipes-grid"></main>
-
-</div>
-
-<script src="js/data.js"></script>
-<script src="js/search.js"></script>
-<script src="js/tags.js"></script>
-<script src="js/dropdown.js"></script>
-<script src="js/ui.js"></script>
-<script src="js/main.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/search.js"></script>
+  <script src="js/tags.js"></script>
+  <script src="js/dropdown.js"></script>
+  <script src="js/ui.js"></script>
+  <script src="js/main.js"></script>
 
 </body>
 </html>

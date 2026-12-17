@@ -1,7 +1,23 @@
-@import 'variables';
-@import 'base';
-@import 'header';
-@import 'dropdown';
-@import 'tags';
-@import 'recipes';
-@import 'responsive';
+// ============================================================
+// MAIN – Entry point
+// Architecture : abstracts → base → layout → components
+// Mobile-first
+// ============================================================
+
+// 1. Abstracts (no CSS output)
+@import "abstracts/variables";
+@import "abstracts/mixins";
+
+// 2. Base
+@import "base/fonts";
+@import "base/reset";
+@import "base/typography";
+
+// 3. Layout
+@import "layout/container";
+@import "layout/header";
+
+// 4. Components
+@import "components/tags";
+@import "components/dropdown";
+@import "components/recipe-card";

@@ -1,0 +1,133 @@
+// ============================================================
+// RECIPES GRID & CARDS
+// ============================================================
+
+.stats {
+  margin: $space-md 0 $space-sm;
+  font-weight: 700;
+  font-size: $font-size-md;
+  color: $color-dark;
+
+  @include respond-to(md) {
+    margin: $space-lg 0 $space-md;
+  }
+}
+
+.recipes-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: $gap;
+  margin-top: $space-md;
+
+  @include respond-to(sm) {
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  }
+
+  @include respond-to(md) {
+    grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+    gap: $space-lg;
+  }
+
+  @include respond-to(lg) {
+    grid-template-columns: repeat(auto-fill, minmax(360px, 1fr));
+  }
+
+  // Message "aucune recette"
+  > p {
+    grid-column: 1 / -1;
+    text-align: center;
+    padding: $space-2xl $space-md;
+    color: $color-text-muted;
+    font-size: $font-size-md;
+  }
+
+  article {
+    background: $color-bg-alt;
+    border-radius: $radius;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    min-height: 380px;
+    box-shadow: $shadow-sm;
+    transition: box-shadow $transition, transform $transition;
+
+    @include respond-to(md) {
+      height: 364px;
+      min-height: 0;
+    }
+
+    &:hover {
+      box-shadow: $shadow-md;
+      transform: translateY(-2px);
+    }
+
+    .img-placeholder {
+      height: 160px;
+      background: linear-gradient(135deg, #d0d0d0 0%, #e8e8e8 100%);
+      flex-shrink: 0;
+
+      @include respond-to(md) {
+        height: 170px;
+      }
+    }
+
+    .content {
+      padding: 14px 16px 18px;
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      min-height: 0;
+
+      h3 {
+        @include flex(row, space-between, flex-start);
+        gap: 10px;
+        font-size: $font-size-md;
+        margin: 0;
+        font-weight: 700;
+
+        > span:first-child {
+          flex: 1;
+          min-width: 0;
+          @include text-ellipsis;
+        }
+
+        .time {
+          flex-shrink: 0;
+          font-size: $font-size-sm;
+          font-weight: 500;
+          color: $color-dark;
+          white-space: nowrap;
+
+          i {
+            margin-right: 4px;
+          }
+        }
+      }
+
+      .description {
+        font-size: $font-size-sm;
+        color: $color-text-muted;
+        @include line-clamp(3);
+        flex-shrink: 0;
+      }
+
+      .ingredients-list {
+        columns: 2;
+        column-gap: 12px;
+        font-size: $font-size-xs;
+        margin-top: auto;
+
+        @include respond-to(md) {
+          font-size: $font-size-sm;
+        }
+
+        li {
+          margin-bottom: 3px;
+          @include text-ellipsis;
+          break-inside: avoid;
+        }
+      }
+    }
+  }
+}
