@@ -65,3 +65,42 @@ function initDropdownEvents() {
 
 // Appel unique au chargement
 // (appelé depuis main.js)
+function refreshDropdown(type, items) {
+  const block = document.querySelector(`.dropdown-block.${type}`);
+  if (!block) return;
+
+  const list = block.querySelector('.list');
+  if (!list) return;
+
+  list.innerHTML = '';
+
+  items.forEach(item => {
+    const li = document.createElement('li');
+    li.className = 'dropdown-item';
+    li.textContent = item;
+    li.setAttribute('role', 'option');
+    li.tabIndex = 0;
+
+    li.addEventListener('click', (e) => {
+      e.stopPropagation();
+      addTag(type, item);
+      closeAllDropdowns();
+      // reset search input
+      const input = block.querySelector('.search-in-dropdown');
+      if (input) input.value = '';
+    });
+
+    li.addEventListener('keydown', (e) => {
+      if (e.key === 'Enter' || e.key === ' ') {
+        e.preventDefault();
+        li.click();
+      }
+    });
+
+    list.appendChild(li);
+  });
+}
+
+function initDropdowns() {
+  initDropdownEvents();
+}

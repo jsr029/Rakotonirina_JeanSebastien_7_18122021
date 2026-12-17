@@ -1,22 +1,23 @@
 {
-  "name": "rakotonirina_jeansebastien_7_18122021",
-  "version": "3.0.0",
-  "description": "P7 Développer un algorithme de recheche en javascript, OpenclassRooms",
-  "main": "index.js",
+  "name": "les-petits-plats",
+  "version": "3.1.0",
+  "description": "P7 – Développer un algorithme de recherche en JavaScript (OpenClassrooms)",
   "scripts": {
-    "sass": "sass --watch ./scss/main.scss:./css/style.css"
-  },
-  "repository": {
-    "type": "git",
-    "url": "git+https://github.com/jsr029/Rakotonirina_JeanSebastien_7_18122021.git"
+    "sass": "sass --watch scss/main.scss:css/style.css --style=expanded --source-map",
+    "sass:build": "sass scss/main.scss:css/style.css --style=compressed --no-source-map",
+    "start": "npx serve ."
   },
   "keywords": [
     "openclassrooms",
     "front-end",
-    "algorithme",
     "javascript",
-    "développer"
+    "algorithme",
+    "sass",
+    "mobile-first"
   ],
   "author": "jsr029",
-  "license": "ISC"
+  "license": "ISC",
+  "devDependencies": {
+    "sass": "^1.69.0"
+  }
 }

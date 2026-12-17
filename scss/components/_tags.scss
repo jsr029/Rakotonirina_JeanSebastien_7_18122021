@@ -1,0 +1,72 @@
+// ============================================================
+// TAGS
+// ============================================================
+
+.tags-container {
+  @include flex(row, flex-start, center, wrap);
+  gap: 10px;
+  min-height: 0;
+  margin-bottom: $space-md;
+
+  @include respond-to(md) {
+    gap: 12px;
+    margin-bottom: $space-lg;
+  }
+
+  // empty state – no extra space
+  &:empty {
+    display: none;
+  }
+}
+
+.tag {
+  @include flex(row, flex-start, center);
+  gap: 8px;
+  padding: 8px 14px;
+  border-radius: $radius;
+  color: #fff;
+  font-weight: 700;
+  font-size: $font-size-sm;
+  line-height: 1.2;
+  animation: tag-in 0.2s ease;
+
+  @include respond-to(md) {
+    font-size: 0.95rem;
+    padding: 8px 16px;
+    gap: 10px;
+  }
+
+  i {
+    cursor: pointer;
+    font-size: 1.15rem;
+    opacity: 0.85;
+    transition: opacity $transition;
+
+    &:hover {
+      opacity: 1;
+    }
+  }
+
+  &.ingredients {
+    background: $color-ingredient;
+  }
+
+  &.appliances {
+    background: $color-appliance;
+  }
+
+  &.ustensils {
+    background: $color-ustensil;
+  }
+}
+
+@keyframes tag-in {
+  from {
+    opacity: 0;
+    transform: scale(0.9);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}

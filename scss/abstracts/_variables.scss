@@ -1,0 +1,55 @@
+// ============================================================
+// VARIABLES – Design tokens
+// ============================================================
+
+// --- Colors ---
+$color-primary:       #d04f4f;   // Rouge titre / accent
+$color-ingredient:    #3282f7;   // Bleu tags & dropdowns
+$color-appliance:     #68d9a4;   // Vert
+$color-ustensil:      #ed6454;   // Rouge-orangé
+$color-dark:          #1e1e1e;
+$color-text:          #353535;
+$color-text-muted:    #7a7a7a;
+$color-bg:            #ffffff;
+$color-bg-alt:        #f2f2f2;
+$color-bg-input:      #e7e7e7;
+$color-border:        #ddd;
+$color-placeholder:   #999;
+
+// --- Typography ---
+$font-primary:   "DM Sans", system-ui, -apple-system, sans-serif;
+$font-secondary: "Lato", system-ui, -apple-system, sans-serif;
+
+$font-size-xs:   0.8rem;
+$font-size-sm:   0.9rem;
+$font-size-base: 1rem;
+$font-size-md:   1.1rem;
+$font-size-lg:   1.25rem;
+$font-size-xl:   1.5rem;
+$font-size-2xl:  2rem;
+$font-size-3xl:  2.5rem;
+
+// --- Spacing ---
+$space-xs:  0.25rem;
+$space-sm:  0.5rem;
+$space-md:  1rem;
+$space-lg:  1.5rem;
+$space-xl:  2rem;
+$space-2xl: 3rem;
+
+// --- Layout ---
+$container-max: 1240px;
+$radius:        5px;
+$radius-lg:     10px;
+$gap:           20px;
+
+// --- Breakpoints (mobile-first) ---
+$bp-sm:  480px;   // large phones
+$bp-md:  768px;   // tablets
+$bp-lg:  992px;   // small desktops
+$bp-xl:  1240px;  // large desktops
+
+// --- Shadows & transitions ---
+$shadow-sm: 0 2px 6px rgba(0, 0, 0, 0.08);
+$shadow-md: 0 4px 14px rgba(0, 0, 0, 0.12);
+$transition: 0.25s ease;
